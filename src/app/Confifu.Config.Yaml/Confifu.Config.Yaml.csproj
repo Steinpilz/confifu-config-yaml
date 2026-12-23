@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="Confifu.Abstractions" Version="2.1.2" />
-    <PackageReference Include="YamlDotNet" Version="5.2.1" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
